@@ -30,6 +30,10 @@ Tabulas izveido un aizpilda `scripts/setup-db.mjs`.
 
 ## Palaišana lokāli
 
+Vienkāršākais veids: Windows datorā divreiz noklikšķini uz **`weblaunch.bat`**. Tas palaiž lapu un atver to pārlūkā. Ja nav faila `.env.local` ar datubāzes savienojumu, tas piedāvā atvērt tiešsaistes versiju: https://klases-darbs-12-12-26.vercel.app
+
+Vai ar komandām:
+
 ```bash
 npm install
 vercel env pull .env.local   # DATABASE_URL no Vercel
